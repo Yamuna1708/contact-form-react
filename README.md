@@ -20,7 +20,7 @@ This is a simple React web application that allows users to submit contact detai
 ## How to Run the Project
 
 1. Clone the repository:
-   git clone https://github.com/your-username/contact-form-react.git
+   git clone https://github.com/Yamuna1708/contact-form-react.git
 
 2. Navigate to the project folder:
    cd contact-form-react
